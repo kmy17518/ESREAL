@@ -1,8 +1,8 @@
 # Logs
 logs/
 
-# Models
-models/
+# Models (repo-root weights folder only; vendored libs keep their models/ packages)
+/models/
 
 # Notebook
 *.ipynb
